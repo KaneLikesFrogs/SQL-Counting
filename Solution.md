@@ -60,7 +60,7 @@ Use "trim" as there are some instances of white space in scenario 3 that this de
 |-------|-------|---|
 |Chocolate|171|19|
 |Strawberry|121.5|14|
-|Vanilla|156|18|
+|Vanilla|172.5|19|
 
 ## Scenario 3:
 

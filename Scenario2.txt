@@ -27,3 +27,4 @@ Aoi: 3: Vanilla
 Nora: 9: Chocolate
 Lucia: 14: Strawberry
 Jakob: 10: Chocolate
+Martin: 9: Vanilla
